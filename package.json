@@ -48,7 +48,7 @@
     "aws-jwt-verify": "5.2.1",
     "class-transformer": "0.5.1",
     "class-validator": "0.15.1",
-    "mongodb": "6.21.0",
+    "mongodb": "7.9.0",
     "onnxruntime-node": "1.30.0",
     "reflect-metadata": "0.2.2",
     "rxjs": "7.8.2",
